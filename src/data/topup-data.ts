@@ -414,7 +414,7 @@ export const HELP_DOCS: Record<
       },
       {
         heading: "Contact Support",
-        body: "Reach our support desk via support@fastengine.store with your Order Reference ID and transaction receipt.",
+        body: "Reach our support desk via support@fastengine.shop with your Order Reference ID and transaction receipt.",
       },
     ],
   },
